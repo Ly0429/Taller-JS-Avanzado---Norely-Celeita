@@ -1,4 +1,4 @@
-//Profe hice dos opciones una como me explicaste en clase y la otra coo lo pides en la rubrica del taller por si acaso jajajaj
+//Profe hice dos opciones una como me explicaste en clase y la otra como lo pides en la rubrica del taller por si acaso jajajaj
 
 //Opción 1 usando el map para transformar datos y el forEach crea y renderiza como me ayudaste a colocarlo en clase 
 
